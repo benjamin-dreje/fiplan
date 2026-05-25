@@ -1,0 +1,79 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.profileLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.profileLink:hover .user {
+  text-decoration: underline;
+}
+
+.buttonPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background: var(--color-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.buttonPrimary:hover {
+  background: #4a8aa2;
+}
+
+.buttonPrimary:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.buttonSecondary {
+  padding: 0.5rem 1rem;
+  font-size: 0.9375rem;
+  color: var(--color-primary);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.buttonSecondary:hover {
+  background: rgba(250, 172, 104, 0.25);
+  border-color: var(--color-accent-2);
+}
+
+.icon {
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user {
+  color: var(--foreground);
+  font-size: 0.9375rem;
+}
+
+.loading {
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+}

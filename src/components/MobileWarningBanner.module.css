@@ -1,0 +1,13 @@
+.banner {
+  padding: 0.65rem 1rem;
+  background: rgba(250, 172, 104, 0.25);
+  border-bottom: 1px solid rgba(250, 172, 104, 0.5);
+  text-align: center;
+}
+
+.text {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--foreground);
+  font-weight: 500;
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "my-dev-tools": {
+      "command": "npm",
+      "args": ["run", "start"],
+      "cwd": "/Users/david/mcps/get_info"
+    }
+  }
+}

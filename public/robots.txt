@@ -1,0 +1,14 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+Disallow: /qweasd
+Disallow: /qweasd/*
+
+# Host
+Host: https://finplan.live
+
+# Sitemaps
+Sitemap: https://finplan.live/sitemap.xml

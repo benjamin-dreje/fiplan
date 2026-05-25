@@ -1,0 +1,25 @@
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.text {
+  font-size: 0.9375rem;
+  color: var(--foreground);
+}
+
+.link {
+  font-size: 0.9375rem;
+  color: var(--foreground);
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

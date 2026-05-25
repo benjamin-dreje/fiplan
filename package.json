@@ -1,0 +1,22 @@
+{
+  "name": "finplan",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "postbuild": "next-sitemap",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.20",
+    "firebase": "^12.8.0",
+    "firebase-admin": "^13.0.0",
+    "mongodb": "^7.0.0",
+    "next": "16.1.6",
+    "next-sitemap": "^4.2.3",
+    "openai": "^6.22.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  }
+}

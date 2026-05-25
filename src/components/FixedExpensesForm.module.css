@@ -1,0 +1,264 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.addBtn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9375rem;
+  color: var(--foreground);
+  background: rgba(250, 206, 104, 0.35);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.addBtn:hover {
+  background: rgba(250, 172, 104, 0.35);
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.th,
+.td {
+  padding: 0.5rem 0.75rem;
+  text-align: right;
+  border-bottom: 1px solid var(--border);
+}
+
+.th {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--foreground);
+}
+
+.tdAction,
+.thAction {
+  width: 2.5rem;
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.input:focus,
+.select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.removeBtn {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.removeBtn:hover:not(:disabled) {
+  background: rgba(250, 172, 104, 0.25);
+  color: var(--foreground);
+}
+
+.removeBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.submitBtn {
+  align-self: flex-start;
+  padding: 0.625rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background: var(--color-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: #4a8aa2;
+}
+
+.submitBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.message {
+  font-size: 0.9375rem;
+  color: var(--foreground);
+}
+
+.hint {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+}
+
+.saved {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.savedTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.savedList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.savedItem {
+  display: flex;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9375rem;
+}
+
+.savedName {
+  flex: 1;
+  font-weight: 500;
+}
+
+.savedAmount {
+  font-variant-numeric: tabular-nums;
+}
+
+.savedType {
+  color: var(--text-muted);
+}
+
+.savedCell {
+  flex: 1;
+  min-width: 0;
+}
+
+.savedCell + .savedCell {
+  flex: 0 0 auto;
+  width: 6rem;
+}
+
+.savedCell + .savedCell + .savedCell {
+  width: 8rem;
+}
+
+.editInput,
+.editSelect {
+  width: 100%;
+  padding: 0.35rem 0.5rem;
+  font-size: 0.9375rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.editInput:focus,
+.editSelect:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.savedActions {
+  flex-shrink: 0;
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.editBtn,
+.saveEditBtn,
+.cancelEditBtn {
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.editBtn {
+  color: var(--foreground);
+  background: rgba(250, 206, 104, 0.35);
+}
+
+.editBtn:hover {
+  background: rgba(250, 172, 104, 0.35);
+}
+
+.saveEditBtn {
+  color: #fff;
+  background: var(--color-primary);
+  border: none;
+}
+
+.saveEditBtn:hover:not(:disabled) {
+  background: #4a8aa2;
+}
+
+.cancelEditBtn {
+  color: var(--text-muted);
+  background: transparent;
+}
+
+.cancelEditBtn:hover:not(:disabled) {
+  background: rgba(250, 104, 104, 0.15);
+}
+
+.deleteBtn {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-accent-3);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.deleteBtn:hover:not(:disabled) {
+  background: rgba(250, 104, 104, 0.15);
+}
+
+.deleteBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
